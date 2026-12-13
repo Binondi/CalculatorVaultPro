@@ -4,7 +4,7 @@
 
 **100% Offline • Zero Internet Permission • AES-256-GCM Encryption**
 
-[![Latest Release](https://img.shields.io/badge/Release-v2.1.5--pro-16a34a?style=for-the-badge&logo=github)](https://github.com/Binondi/CalculatorVaultPro/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v2.1.9--pro-16a34a?style=for-the-badge&logo=github)](https://github.com/Binondi/CalculatorVaultPro/releases/latest)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Binondi/CalculatorVaultPro/releases/latest)
 [![Offline](https://img.shields.io/badge/Internet_Permission-None-0ea5e9?style=for-the-badge)](https://calculatorhideapp.vercel.app/pro)
 
