@@ -1,6 +1,6 @@
 <div align="center">
 
-# Calculator Pro — Offline Privacy Vault
+# Calculator Pro - Offline Privacy Vault
 
 **100% Offline • Zero Internet Permission • AES-256-GCM Encryption**
 
